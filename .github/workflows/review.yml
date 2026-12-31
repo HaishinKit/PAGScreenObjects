@@ -1,0 +1,21 @@
+name: Review
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: xcode-27
+    timeout-minutes: 20
+    env:
+      LIBDISPATCH_COOPERATIVE_POOL_STRICT: '1'
+      SWIFT_BACKTRACE: interactive=no
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Select Xcode version
+        run: /usr/bin/ruby scripts/with_xcode.rb --github-env
+      - name: Test
+        run: swift test --no-parallel
+      - name: Generate documentation
+        run: swift package generate-documentation --target PAGHaishinKit
