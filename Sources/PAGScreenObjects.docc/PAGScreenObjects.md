@@ -1,17 +1,17 @@
-# ``PAGHaishinKit``
+# ``PAGScreenObjects``
 
 Compose silent PAG animation frames with MediaMixer using an optional, source-built libpag binary.
 
 ## Installation
 
-Add the independent [PAGHaishinKit package](https://github.com/HaishinKit/PAGHaishinKit) through SwiftPM and select its `PAGHaishinKit` product. The development branch requires HaishinKit 2.3.3 or later. SwiftPM resolves [libpag-xcframework v4.5.106](https://github.com/HaishinKit/libpag-xcframework/releases/tag/v4.5.106) by default. iOS 16+ and macOS 13+ are supported; the binary contains arm64 device, simulator and macOS slices only.
+Add the independent [PAGScreenObjects package](https://github.com/HaishinKit/PAGScreenObjects) through SwiftPM and select its `PAGScreenObjects` product. The development branch requires HaishinKit 2.3.3 or later. SwiftPM resolves [libpag-xcframework v4.5.106](https://github.com/HaishinKit/libpag-xcframework/releases/tag/v4.5.106) by default. iOS 16+ and macOS 13+ are supported; the binary contains arm64 device, simulator and macOS slices only.
 
 For a self-built development binary, use the HaishinKit.swift sample generator with `PAG_XCFRAMEWORK_PACKAGE_DIR` set to the local binary package. Builds use the last successfully generated configuration.
 
 ## Playback and ownership
 
 ```swift
-import PAGHaishinKit
+import PAGScreenObjects
 
 // On ScreenActor. Read a bounded, security-scoped document off the UI actor first.
 let overlay = try await PAGScreenObject(data: data)

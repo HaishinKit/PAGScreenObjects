@@ -8,7 +8,7 @@ Each slice uses a static `libpag.a` and a namespaced
 
 ## 📦 Sample builds
 
-Clone PAGHaishinKit and HaishinKit.swift next to each other. Run the sample commands from the HaishinKit.swift checkout. Set `PAG_HAISHINKIT_PACKAGE_DIR` when the PAGHaishinKit checkout is elsewhere.
+Clone PAGScreenObjects and HaishinKit.swift next to each other. Run the sample commands from the HaishinKit.swift checkout. Set `PAG_SCREEN_OBJECTS_PACKAGE_DIR` when the PAGScreenObjects checkout is elsewhere.
 
 ```sh
 ruby Examples/scripts/prepare-pag-example.rb
@@ -39,7 +39,7 @@ Overlapping generator calls are serialized through ignored locks in the sample a
 
 ## 🧪 Decoder and output checks
 
-Run these commands from the PAGHaishinKit checkout.
+Run these commands from the PAGScreenObjects checkout.
 
 ```sh
 PAG_TEST_FIXTURE=/path/to/alpha.pag \
