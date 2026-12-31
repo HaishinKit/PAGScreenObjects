@@ -1,7 +1,7 @@
 import Foundation
 import Testing
 
-@testable import PAGHaishinKit
+@testable import PAGScreenObjects
 
 struct PAGInputValidationTests {
     @Test

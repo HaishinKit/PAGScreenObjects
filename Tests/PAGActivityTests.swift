@@ -4,7 +4,7 @@ import Foundation
 import HaishinKit
 import Testing
 
-@testable import PAGHaishinKit
+@testable import PAGScreenObjects
 
 @Suite(.serialized, .enabled(if: ProcessInfo.processInfo.environment["PAG_TEST_FIXTURE"] != nil))
 struct PAGActivityTests {

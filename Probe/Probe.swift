@@ -3,7 +3,7 @@ import CoreImage
 import Foundation
 import HaishinKit
 import ImageIO
-import PAGHaishinKit
+import PAGScreenObjects
 import UniformTypeIdentifiers
 
 @main

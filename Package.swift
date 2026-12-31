@@ -13,18 +13,18 @@ if let binaryPackage {
     binaryDependency = .package(url: "https://github.com/HaishinKit/libpag-xcframework.git", exact: "4.5.106")
 }
 let package = Package(
-    name: "PAGHaishinKit",
+    name: "PAGScreenObjects",
     platforms: [.iOS(.v16), .macOS(.v13)],
-    products: [.library(name: "PAGHaishinKit", targets: ["PAGHaishinKit"])],
+    products: [.library(name: "PAGScreenObjects", targets: ["PAGScreenObjects"])],
     dependencies: [
         .package(url: "https://github.com/HaishinKit/HaishinKit.swift.git", from: "2.3.3"),
         .package(url: "https://github.com/swiftlang/swift-docc-plugin", from: "1.4.5"),
         binaryDependency
     ],
     targets: [
-        .testTarget(name: "PAGHaishinKitTests", dependencies: ["PAGHaishinKit", .product(name: "libpag", package: "libpag-xcframework")], path: "Tests"),
-        .executableTarget(name: "PAGProbe", dependencies: ["PAGHaishinKit"], path: "Probe"),
-        .target(name: "PAGHaishinKit", dependencies: [
+        .testTarget(name: "PAGScreenObjectsTests", dependencies: ["PAGScreenObjects", .product(name: "libpag", package: "libpag-xcframework")], path: "Tests"),
+        .executableTarget(name: "PAGProbe", dependencies: ["PAGScreenObjects"], path: "Probe"),
+        .target(name: "PAGScreenObjects", dependencies: [
             .product(name: "HaishinKit", package: "HaishinKit.swift"),
             .product(name: "libpag", package: "libpag-xcframework")
         ], path: "Sources")
